@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+  <style>
+    .bg1 { stop-color:#f6f6f8 } .bg2 { stop-color:#e6e5ea }
+    .line { stroke:#c9c8ce } .dot { fill:#c4c3c9 }
+    .pill { fill:#ffffff; stroke:#e3e2e7 }
+    .ph { fill:#a4a3aa } .ico { stroke:#5b5a61 } .key { fill:#f1f0f4; stroke:#dcdbe0 } .keyt { fill:#8d8c93 }
+    .hero { fill:#b3b2b8 } .sub { fill:#97969d } .chip { fill:#ffffff; stroke:#e3e2e7 } .chipt { fill:#6e6d74 }
+    .user { fill:#ffffff; stroke:#e3e2e7 } .usert { fill:#3d3c42 } .av { fill:#d9d8de } .avt { fill:#5b5a61 }
+    .green { fill:#2da44e }
+    @media (prefers-color-scheme: dark) {
+      .bg1 { stop-color:#17181c } .bg2 { stop-color:#0f1013 }
+      .line { stroke:#2a2b31 } .dot { fill:#33343b }
+      .pill { fill:#1d1e23; stroke:#2c2d34 }
+      .ph { fill:#6c6d75 } .ico { stroke:#a9aab2 } .key { fill:#25262c; stroke:#34353c } .keyt { fill:#80818a }
+      .hero { fill:#5d5e66 } .sub { fill:#7f8089 } .chip { fill:#1d1e23; stroke:#2c2d34 } .chipt { fill:#a9aab2 }
+      .user { fill:#1d1e23; stroke:#2c2d34 } .usert { fill:#d6d7dd } .av { fill:#2e2f36 } .avt { fill:#c6c7ce }
+      .green { fill:#3fb950 }
+    }
+    .glow { animation: pulse 3.2s ease-in-out infinite; transform-origin: 676px 61px; }
+    @keyframes pulse { 0%,100% { opacity:.55; transform:scale(1) } 50% { opacity:1; transform:scale(1.18) } }
+    .caret { animation: blink 1.1s steps(1) infinite } @keyframes blink { 50% { opacity:0 } }
+    .fade { animation: rise 1.2s ease-out both } @keyframes rise { from { opacity:0; transform:translateY(8px) } to { opacity:1; transform:none } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="bg1"/><stop offset="1" class="bg2"/></linearGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7c8cff"/><stop offset=".55" stop-color="#5b6bff" stop-opacity=".55"/><stop offset="1" stop-color="#5b6bff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-60%" width="140%" height="220%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#000" flood-opacity=".07"/></filter>
+    <clipPath id="r"><rect width="880" height="330" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#r)">
+    <rect width="880" height="330" fill="url(#bg)"/>
+    <!-- faint diagonal lines + nodes, like the reference -->
+    <g class="line" stroke-width="1" fill="none" opacity=".8">
+      <path d="M-20 300 L250 150"/><path d="M40 340 Q160 250 230 190 T380 60"/>
+      <path d="M600 330 L900 170"/><path d="M640 20 L900 120"/><path d="M700 340 Q760 250 900 230"/>
+    </g>
+    <g class="dot"><circle cx="250" cy="150" r="3"/><circle cx="380" cy="60" r="3"/><circle cx="742" cy="246" r="3"/><circle cx="820" cy="89" r="3"/><circle cx="118" cy="232" r="2.5"/></g>
+
+    <!-- top-left user pill -->
+    <g filter="url(#sh)"><rect class="user" x="28" y="44" width="150" height="34" rx="17"/></g>
+    <circle class="av" cx="47" cy="61" r="11"/><text class="avt" x="47" y="65" font-size="10" font-weight="600" text-anchor="middle">RK</text>
+    <text class="usert" x="65" y="66" font-size="13" font-weight="500">rushikedhar04</text>
+    <path class="ico" d="M163 58 l4 4 l4 -4" fill="none" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- search pill -->
+    <g filter="url(#sh)"><rect class="pill" x="250" y="40" width="460" height="42" rx="21"/></g>
+    <circle class="ico" cx="275" cy="61" r="7" fill="none" stroke-width="1.6"/><path class="ico" d="M280 66 l5 5" stroke-width="1.6" stroke-linecap="round"/>
+    <text class="ph" x="294" y="66" font-size="14">Ask me about RAG, agents, or LLM evals<tspan class="caret">|</tspan></text>
+    <circle class="glow" cx="676" cy="61" r="15" fill="url(#orb)"/>
+    <circle cx="676" cy="61" r="6" fill="#5b6bff"/>
+    <rect class="key" x="694" y="52" width="10" height="18" rx="3" opacity="0"/>
+
+    <!-- hero -->
+    <g class="fade">
+      <text class="hero" x="440" y="176" font-size="58" font-weight="600" text-anchor="middle" letter-spacing="-1">Howdy, I'm Rushi</text>
+      <text class="sub" x="440" y="210" font-size="15" text-anchor="middle">AI Engineer · MS Computer Science @ University of Houston · 4.0 GPA</text>
+    </g>
+
+    <!-- chips -->
+    <g filter="url(#sh)">
+      <rect class="chip" x="222" y="240" width="160" height="30" rx="15"/>
+      <rect class="chip" x="392" y="240" width="120" height="30" rx="15"/>
+      <rect class="chip" x="522" y="240" width="136" height="30" rx="15"/>
+    </g>
+    <circle class="green" cx="241" cy="255" r="4"/>
+    <text class="chipt" x="253" y="260" font-size="12.5" font-weight="500">Open to AI roles</text>
+    <text class="chipt" x="452" y="260" font-size="12.5" font-weight="500" text-anchor="middle">RAG · Agents</text>
+    <text class="chipt" x="590" y="260" font-size="12.5" font-weight="500" text-anchor="middle">LLMOps · Evals</text>
+  </g>
+</svg>
